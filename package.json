@@ -2,18 +2,21 @@
   "name": "impact-divin",
   "version": "1.0.0",
   "private": true,
+  "scripts": {
+    "build": "echo build ok",
+    "sync": "npx cap sync android"
+  },
   "dependencies": {
-    "@capacitor/android": "6.1.2",
-    "@capacitor/app": "6.0.1",
-    "@capacitor/camera": "6.0.1",
-  
-    "@capacitor/core": "6.1.2",
-    "@capacitor/filesystem": "6.0.1",
-    "@capacitor/haptics": "6.0.1",
-    "@capacitor/keyboard": "6.0.1",
-    "@capacitor/status-bar": "6.0.1"
+    "@capacitor/android": "^7.4.0",
+    "@capacitor/app": "^7.0.2",
+    "@capacitor/camera": "^7.0.2",
+    "@capacitor/core": "^7.4.0",
+    "@capacitor/filesystem": "^7.0.2",
+    "@capacitor/haptics": "^7.0.2",
+    "@capacitor/keyboard": "^7.0.2",
+    "@capacitor/status-bar": "^7.0.2"
   },
   "devDependencies": {
-    "@capacitor/cli": "6.1.2"
+    "@capacitor/cli": "^7.4.0"
   }
 }
